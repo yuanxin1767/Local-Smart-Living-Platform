@@ -1,0 +1,7 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="32" fill="#EEF1FF"/>
+  <circle cx="320" cy="168" r="118" fill="#5B6DFF"/>
+  <rect x="172" y="250" width="296" height="46" rx="23" fill="#29318F"/>
+  <text x="320" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="80" font-weight="700" fill="#FFFFFF">KTV</text>
+  <text x="320" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#303B9F">SING ROOM</text>
+</svg>

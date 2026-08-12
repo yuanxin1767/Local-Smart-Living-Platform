@@ -1,0 +1,7 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="32" fill="#FCEEFF"/>
+  <circle cx="320" cy="168" r="118" fill="#C76BDD"/>
+  <rect x="164" y="250" width="312" height="46" rx="23" fill="#6C347C"/>
+  <text x="320" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF">NAIL</text>
+  <text x="320" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#7A3A8C">BEAUTY</text>
+</svg>

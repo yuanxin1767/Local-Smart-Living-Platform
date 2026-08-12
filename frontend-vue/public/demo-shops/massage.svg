@@ -1,0 +1,7 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="32" fill="#F3F0FF"/>
+  <circle cx="320" cy="168" r="118" fill="#8B6BE8"/>
+  <rect x="164" y="250" width="312" height="46" rx="23" fill="#4C348F"/>
+  <text x="320" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="700" fill="#FFFFFF">RELAX</text>
+  <text x="320" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#5C3EA6">MASSAGE</text>
+</svg>

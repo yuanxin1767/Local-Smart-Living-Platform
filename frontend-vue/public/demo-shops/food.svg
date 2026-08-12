@@ -1,0 +1,7 @@
+<svg width="640" height="420" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="420" rx="32" fill="#FFF0E5"/>
+  <circle cx="320" cy="168" r="118" fill="#FF8A3D"/>
+  <rect x="168" y="250" width="304" height="46" rx="23" fill="#8A3F17"/>
+  <text x="320" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#FFFFFF">FOOD</text>
+  <text x="320" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#9A4517">LOCAL TASTE</text>
+</svg>
